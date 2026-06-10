@@ -20,11 +20,11 @@ Looking for more resources to enhance your experience with Claude and AI assista
 
 ## Contributing
 
-The Claude Cookbooks thrives on the contributions of the developer community. We value your input, whether it's submitting an idea, fixing a typo, adding a new guide, or improving an existing one. By contributing, you help make this resource even more valuable for everyone.
+The Claude Cookbooks thrive on the contributions of the developer community. We value your input, whether it's submitting an idea, fixing a typo, adding a new guide, or improving an existing one. By contributing, you help make this resource even more valuable for everyone.
 
 To avoid duplication of efforts, please review the existing issues and pull requests before contributing.
 
-If you have ideas for new examples or guides, share them on the [issues page](https://github.com/anthropics/anthropic-cookbook/issues).
+If you have ideas for new examples or guides, share them on the [issues page](https://github.com/anthropics/claude-cookbooks/issues).
 
 ## Table of recipes
 
